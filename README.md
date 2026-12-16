@@ -489,14 +489,23 @@ Recursos, herramientas, modelos y guías para aprovechar la IA en abierto: asist
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Colección de referencia de servidores MCP (filesystem, git, fetch, memory, sequential-thinking, etc.).
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Lista comunitaria de servidores MCP por categoría.
 - [MCP Registry / Inspector](https://github.com/modelcontextprotocol/inspector) — Herramienta para inspeccionar y depurar servidores MCP.
-- [sparkgeo/geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers) — Registro curado de 80+ servidores MCP geoespaciales (geocodificación, rutas, imágenes satelitales, SIG de escritorio, etc.).
+- [sparkgeo/geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers) — Registro curado de servidores MCP geoespaciales (geocodificación, rutas, imágenes satelitales, SIG de escritorio, etc.).
+- [es-ine/mcp (INE, oficial)](https://github.com/es-ine/mcp) — Servidor MCP oficial del INE para consultar la API JSON de INEbase (IPC, EPA, PIB, padrón, etc.) con filtros, desagregación territorial (CCAA/provincia/municipio) y trazabilidad (operación, tabla, URL y filtros).
 - [mahdin75/gis-mcp](https://github.com/mahdin75/gis-mcp) — Servidor MCP de código abierto para operaciones SIG y geoespaciales (geoprocesamiento, geometrías, ráster).
 - [jjsantos01/qgis_mcp](https://github.com/jjsantos01/qgis_mcp) — Conecta QGIS con LLMs mediante MCP para controlar una sesión de QGIS.
 - [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp) — Alternativa de integración QGIS + MCP.
+- [nic01asFr/QgisRemoteMCP](https://github.com/nic01asFr/QgisRemoteMCP) — QGIS Desktop en Docker expuesto por MCP (1000+ algoritmos de Processing).
+- [mahdin75/geoserver-mcp](https://github.com/mahdin75/geoserver-mcp) — Gestión de GeoServer vía MCP (workspaces, capas y estilos) sobre la API REST.
+- [receptopalak/postgis-mcp](https://github.com/receptopalak/postgis-mcp) — Conexión y consultas a PostgreSQL/PostGIS desde asistentes MCP.
+- [deltorro2/geo-post-mcp](https://github.com/deltorro2/geo-post-mcp) — Consultas SQL/espaciales sobre PostgreSQL/PostGIS con salida GeoJSON.
+- [JordanGunn/gdal-mcp](https://github.com/JordanGunn/gdal-mcp) — Flujos raster/vector tipo GDAL (Rasterio/GeoPandas/PyProj): conversión, reproyección, COG y metadatos.
+- [NERVsystems/osmmcp](https://github.com/NERVsystems/osmmcp) — Herramientas OSM (geocodificación, rutas, POIs, análisis de vecindario) en MCP.
+- [open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp) — Geocodificación/inversa, POI y direcciones sobre OpenStreetMap.
+- [pipeworx-io/mcp-osrm](https://github.com/pipeworx-io/mcp-osrm) — Rutas, distancias y tiempos de viaje vía OSRM.
+- [BnJam/stac-mcp](https://github.com/BnJam/stac-mcp) — Búsqueda en lenguaje natural sobre catálogos STAC (p. ej. Planetary Computer).
+- [nasa/earthdata-mcp](https://github.com/nasa/earthdata-mcp) — Descubrimiento y acceso a datasets Earthdata/CMR de la NASA.
+- [cameronking4/google-earth-engine-mcp](https://github.com/cameronking4/google-earth-engine-mcp) — Consulta y ejecución de tareas en Google Earth Engine vía MCP.
 - [mapbox/mcp-server](https://github.com/mapbox/mcp-server) — Servidor MCP de Mapbox para geocodificación, isocronas, direcciones y mapas.
-- [geoserver-mcp](https://github.com/modelcontextprotocol/servers) — Integración con GeoServer vía MCP (gestión de workspaces, capas y estilos) (ver registro de geo-mcp).
-- [PostGIS MCP servers](https://github.com/sparkgeo/geo-mcp-servers) — Servidores MCP para consultar bases de datos espaciales PostGIS (ver registro geo-mcp).
-- [OSM MCP servers](https://github.com/sparkgeo/geo-mcp-servers) — Servidores MCP para geocodificación, rutas y datos de OpenStreetMap (ver registro geo-mcp).
 
 ### Dónde encontrar modelos gratuitos / de código abierto
 
