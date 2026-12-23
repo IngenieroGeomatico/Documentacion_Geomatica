@@ -146,8 +146,12 @@ Aplicaciones de escritorio, herramientas de campo y suites de procesado técnico
 - [Hugin](https://hugin.sourceforge.io/) — Software de ensamblado panorámico con calibración de parámetros ópticos y corrección de distorsión de lentes.
 - [Triangle Splatting](https://trianglesplatting.github.io/) — Representación de campos de radiancia (*radiance fields*) mediante microtriángulos; optimizada para renderizado en tiempo real y compatibilidad directa con mallas poligonales y motores gráficos.
 - [nerfstudio](https://docs.nerf.studio/) — Framework modular para reconstrucción 3D y renderizado volumétrico mediante NeRF, 3D Gaussian Splatting (3DGS) y exportación a mallas/splats.
+- [SplatTransform (PlayCanvas)](https://github.com/playcanvas/splat-transform) — CLI y librería para convertir y procesar Gaussian Splats (PLY, SPLAT, KSPLAT, SOG, SPZ, etc.): filtrado, transformación, fusión, reordenado y generación de LOD/salidas optimizadas para web.
 - [3D Tiles Tools](https://github.com/CesiumGS/3d-tiles-tools) — Utilidades oficiales de Cesium para optimizar, validar y convertir conjuntos de datos 3D Tiles.
 - [obj23dtiles](https://github.com/PrincessGod/obj23dtiles) — Conversor de modelos 3D (OBJ, glTF, GLB) a 3D Tiles (`b3dm` / `tileset.json`) con optimización de cajas envolventes (*bounding boxes*) y LOD.
+- [Obj2Tiles (OpenDroneMap)](https://github.com/OpenDroneMap/Obj2Tiles) — Convierte modelos OBJ a 3D Tiles mediante división espacial, decimación multinivel (LOD) y reempaquetado de texturas.
+- [mago-3d-tiler](https://github.com/Gaia3D/mago-3d-tiler) — Generador de 3D Tiles desde múltiples formatos (OBJ, FBX, 3DS, glTF/GLB, IFC, CityGML, LAS/LAZ, SHP/GeoJSON/GPKG) con soporte de CRS y compresión Draco/KTX2.
+- [gotiler](https://github.com/mfbonfigli/gotiler) — Conversor rápido (out-of-core) de nubes de puntos (LAS/LAZ/E57/PLY) y escenas de Gaussian Splatting (PLY) a 3D Tiles, con soporte de `KHR_gaussian_splatting`.
 - [Recursos y generadores de 3D Tiles](https://github.com/CesiumGS/3d-tiles/blob/main/RESOURCES.md#generators) — Catálogo curado de herramientas para generar tilesets 3D Tiles.
 
 ### Calibración de cámaras y visión por computador
